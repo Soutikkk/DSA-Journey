@@ -1,6 +1,7 @@
 """Small checkpoints recorded while continuing the DSA practice journey."""
 
 CHECKPOINTS = []
+CHECKPOINTS.append("DSA checkpoint 18")
 CHECKPOINTS.append("DSA checkpoint 17")
 CHECKPOINTS.append("DSA checkpoint 16")
 CHECKPOINTS.append("DSA checkpoint 15")
