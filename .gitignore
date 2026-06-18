@@ -1,0 +1,11 @@
+# Ignore local test cases
+Input.txt
+Output.txt
+
+# Ignore compiled executable binaries
+*.exe
+
+# Ignore local boilerplate/template setups
+Test_setup_c++.cpp
+Test_setup_java.java
+Test_Setup_python.py
